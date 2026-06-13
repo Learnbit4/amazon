@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazon - Shop. Fast. Easy.</title>
+  <link rel="stylesheet" href="amazon.css" />
+</head>
+<body>
+
+  <!-- =====================
+       TOP NAVIGATION
+       ===================== -->
+  <nav class="nav">
+    <div class="nav-logo">amazon</div>
+
+    <div class="nav-location">
+      <span>Deliver to</span>
+      <span>Nairobi 00100</span>
+    </div>
+
+    <div class="search-bar">
+      <select>
+        <option>All</option>
+        <option>Electronics</option>
+        <option>Fashion</option>
+        <option>Books</option>
+        <option>Home &amp; Kitchen</option>
+        <option>Sports</option>
+        <option>Beauty</option>
+        <option>Toys</option>
+      </select>
+      <input type="text" placeholder="Search Amazon" />
+      <button class="search-btn">&#128269;</button>
+    </div>
+
+    <div class="nav-right">
+      <div class="nav-item">
+        <small>Hello, sign in</small>
+        <strong>Account &amp; Lists &#9660;</strong>
+      </div>
+      <div class="nav-item">
+        <small>Returns</small>
+        <strong>&amp; Orders</strong>
+      </div>
+      <div class="nav-item cart-nav cart-icon">
+        <span class="cart-count">0</span>
+        <strong>&#128722; Cart</strong>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =====================
+       SUB NAVIGATION
+       ===================== -->
+  <div class="subnav">
+    <div class="subnav-item bold">&#9776; All</div>
+    <div class="subnav-item">Today's Deals</div>
+    <div class="subnav-item">Customer Service</div>
+    <div class="subnav-item">Registry</div>
+    <div class="subnav-item">Gift Cards</div>
+    <div class="subnav-item">Sell</div>
+    <div class="subnav-item bold" style="color:#FF9900;">&#127381; New Arrivals</div>
+    <div class="subnav-item">Electronics</div>
+    <div class="subnav-item">Fashion</div>
+    <div class="subnav-item">Home &amp; Kitchen</div>
+  </div>
+
+  <!-- =====================
+       HERO BANNER
+       ===================== -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="hero-badge">&#127381; Limited Time Deal</span>
+        <h1>Big Spring Sale<br />Up to 60% Off</h1>
+        <p>Shop top deals across Electronics, Fashion, Home &amp; more. Free delivery on eligible orders.</p>
+        <button class="hero-cta">Shop Now &#8594;</button>
+      </div>
+      <div class="hero-img">&#127873;</div>
+    </div>
+  </div>
+
+  <!-- =====================
+       DEAL FILTER CHIPS
+       ===================== -->
+  <div class="deal-strip">
+    <div class="deal-chip active">All Deals</div>
+    <div class="deal-chip">Electronics</div>
+    <div class="deal-chip">Fashion</div>
+    <div class="deal-chip">Home &amp; Kitchen</div>
+    <div class="deal-chip">Books</div>
+    <div class="deal-chip">Sports</div>
+    <div class="deal-chip">Beauty</div>
+    <div class="deal-chip">Toys</div>
+    <div class="deal-chip">Groceries</div>
+  </div>
+
+  <!-- =====================
+       MAIN CONTENT GRID
+       ===================== -->
+  <div class="main">
+
+    <!-- Sign In Card -->
+    <div class="card">
+      <h2>Sign in for the best experience</h2>
+      <button style="width:100%;background:#FF9900;border:none;padding:10px;font-size:14px;font-weight:700;border-radius:3px;cursor:pointer;color:#111;">
+        Sign in securely &#8594;
+      </button>
+      <a class="see-more" href="#">New customer? Start here &#9654;</a>
+    </div>
+
+    <!-- Today's Deals -->
+    <div class="card" style="grid-column: span 2;">
+      <h2>&#9889; Today's Deals</h2>
+      <div class="deals-row">
+
+        <div class="deal-card">
+          <div class="deal-img">&#128187;</div>
+          <span class="deal-badge">-47%</span>
+          <div class="deal-title">Apple MacBook Air M2</div>
+          <div class="deal-old">KES 159,999</div>
+          <div class="deal-new">KES 84,999</div>
+        </div>
+
+        <div class="deal-card">
+          <div class="deal-img">&#127911;</div>
+          <span class="deal-badge">-32%</span>
+          <div class="deal-title">Sony WH-1000XM5 Headphones</div>
+          <div class="deal-old">KES 45,000</div>
+          <div class="deal-new">KES 30,500</div>
+        </div>
+
+        <div class="deal-card">
+          <div class="deal-img">&#128247;</div>
+          <span class="deal-badge">-55%</span>
+          <div class="deal-title">Canon EOS Rebel Camera Kit</div>
+          <div class="deal-old">KES 89,999</div>
+          <div class="deal-new">KES 40,500</div>
+        </div>
+
+        <div class="deal-card">
+          <div class="deal-img">&#128241;</div>
+          <span class="deal-badge">-28%</span>
+          <div class="deal-title">Samsung Galaxy S24 Ultra</div>
+          <div class="deal-old">KES 140,000</div>
+          <div class="deal-new">KES 100,800</div>
+        </div>
+
+        <div class="deal-card">
+          <div class="deal-img">&#128167;</div>
+          <span class="deal-badge">-40%</span>
+          <div class="deal-title">Instant Pot Duo 7-in-1</div>
+          <div class="deal-old">KES 18,500</div>
+          <div class="deal-new">KES 11,100</div>
+        </div>
+
+      </div>
+      <a class="see-more" href="#">See all deals &#9654;</a>
+    </div>
+
+    <!-- Electronics -->
+    <div class="card">
+      <h2>Top Electronics</h2>
+      <div class="prod-grid">
+        <div class="prod-item">
+          <div class="prod-img">&#128250;</div>
+          <div class="prod-label">Fire TV Stick 4K Max</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="prod-price">KES 7,499</div>
+        </div>
+        <div class="prod-item">
+          <div class="prod-img">&#128266;</div>
+          <div class="prod-label">Echo Dot 5th Gen</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+          <div class="prod-price">KES 5,999</div>
+        </div>
+        <div class="prod-item">
+          <div class="prod-img">&#9200;</div>
+          <div class="prod-label">Fitbit Charge 6</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="prod-price">KES 22,000</div>
+        </div>
+        <div class="prod-item">
+          <div class="prod-img">&#128736;</div>
+          <div class="prod-label">Kindle Paperwhite</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="prod-price">KES 15,500</div>
+        </div>
+      </div>
+      <a class="see-more" href="#">See more in Electronics &#9654;</a>
+    </div>
+
+    <!-- Fashion -->
+    <div class="card">
+      <h2>Fashion Picks</h2>
+      <div class="prod-grid">
+        <div class="prod-item">
+          <div class="prod-img">&#128083;</div>
+          <div class="prod-label">Men's Leather Wallet</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="prod-price">KES 2,200</div>
+        </div>
+        <div class="prod-item">
+          <div class="prod-img">&#128092;</div>
+          <div class="prod-label">Women's Tote Bag</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+          <div class="prod-price">KES 3,800</div>
+        </div>
+        <div class="prod-item">
+          <div class="prod-img">&#128095;</div>
+          <div class="prod-label">Running Sneakers</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="prod-price">KES 6,500</div>
+        </div>
+        <div class="prod-item">
+          <div class="prod-img">&#129397;</div>
+          <div class="prod-label">Aviator Sunglasses</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+          <div class="prod-price">KES 1,900</div>
+        </div>
+      </div>
+      <a class="see-more" href="#">See more in Fashion &#9654;</a>
+    </div>
+
+    <!-- Home & Kitchen -->
+    <div class="card">
+      <h2>Home &amp; Kitchen</h2>
+      <div class="prod-grid">
+        <div class="prod-item">
+          <div class="prod-img">&#9749;</div>
+          <div class="prod-label">Nespresso Vertuo Machine</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="prod-price">KES 24,500</div>
+        </div>
+        <div class="prod-item">
+          <div class="prod-img">&#129380;</div>
+          <div class="prod-label">Air Fryer XL 5.8 Qt</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+          <div class="prod-price">KES 10,800</div>
+        </div>
+        <div class="prod-item">
+          <div class="prod-img">&#129507;</div>
+          <div class="prod-label">Egyptian Cotton Sheets</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="prod-price">KES 5,200</div>
+        </div>
+        <div class="prod-item">
+          <div class="prod-img">&#127981;</div>
+          <div class="prod-label">Ceramic Knife Set</div>
+          <div class="stars">&#9733;&#9733;&#9734;&#9734;&#9734;</div>
+          <div class="prod-price">KES 3,100</div>
+        </div>
+      </div>
+      <a class="see-more" href="#">See more in Home &#9654;</a>
+    </div>
+
+    <!-- Books -->
+    <div class="card">
+      <h2>Bestselling Books</h2>
+      <div class="prod-grid">
+        <div class="prod-item">
+          <div class="prod-img">&#128218;</div>
+          <div class="prod-label">Atomic Habits – James Clear</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="prod-price">KES 1,650</div>
+        </div>
+        <div class="prod-item">
+          <div class="prod-img">&#128214;</div>
+          <div class="prod-label">The Alchemist – Paulo Coelho</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="prod-price">KES 990</div>
+        </div>
+        <div class="prod-item">
+          <div class="prod-img">&#128217;</div>
+          <div class="prod-label">Rich Dad Poor Dad</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+          <div class="prod-price">KES 1,200</div>
+        </div>
+        <div class="prod-item">
+          <div class="prod-img">&#128215;</div>
+          <div class="prod-label">Educated – Tara Westover</div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="prod-price">KES 1,450</div>
+        </div>
+      </div>
+      <a class="see-more" href="#">See more in Books &#9654;</a>
+    </div>
+
+    <!-- Promotional Banners -->
+    <div class="banner-card orange" style="grid-column: span 2;">
+      <div class="banner-content">
+        <h2>Amazon Prime</h2>
+        <p>Free same-day delivery, Prime Video, Music and more. Try free for 30 days.</p>
+        <button class="banner-btn">Try Prime Free &#8594;</button>
+      </div>
+      <div class="banner-icon">&#128081;</div>
+    </div>
+
+    <div class="banner-card blue">
+      <div class="banner-content">
+        <h2>Alexa Smart Home</h2>
+        <p>Control your home with your voice.</p>
+        <button class="banner-btn">Shop Alexa &#8594;</button>
+      </div>
+      <div class="banner-icon">&#128266;</div>
+    </div>
+
+    <div class="banner-card green">
+      <div class="banner-content">
+        <h2>Sell on Amazon</h2>
+        <p>Reach millions of customers globally.</p>
+        <button class="banner-btn">Start Selling &#8594;</button>
+      </div>
+      <div class="banner-icon">&#128200;</div>
+    </div>
+
+  </div><!-- end .main -->
+
+  <!-- =====================
+       FOOTER
+       ===================== -->
+  <footer>
+    <div class="footer-back-top">&#8679; Back to top</div>
+
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>Get to Know Us</h4>
+        <a href="#">About Amazon</a>
+        <a href="#">Careers</a>
+        <a href="#">Press Releases</a>
+        <a href="#">Amazon Science</a>
+      </div>
+      <div class="footer-col">
+        <h4>Make Money with Us</h4>
+        <a href="#">Sell products</a>
+        <a href="#">Become an Affiliate</a>
+        <a href="#">Advertise Your Products</a>
+        <a href="#">Self-Publish with KDP</a>
+      </div>
+      <div class="footer-col">
+        <h4>Payment Products</h4>
+        <a href="#">Amazon Business Card</a>
+        <a href="#">Shop with Points</a>
+        <a href="#">Reload Your Balance</a>
+        <a href="#">Amazon Currency Converter</a>
+      </div>
+      <div class="footer-col">
+        <h4>Let Us Help You</h4>
+        <a href="#">Your Account</a>
+        <a href="#">Your Orders</a>
+        <a href="#">Shipping Rates &amp; Policies</a>
+        <a href="#">Returns &amp; Replacements</a>
+        <a href="#">Help</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-logo">amazon</div>
+      <p>
+        &copy;
+        Silas M
+      </p>
+      <p>&#169; 2026, Amazon.com, Inc. or its affiliates &middot; Privacy &middot; Terms &middot; Accessibility</p>
+    </div>
+  </footer>
+
+  <script src="amazon.js"></script>
+</body>
+</html>
